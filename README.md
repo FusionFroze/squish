@@ -6,8 +6,16 @@ Compress your PDFs in your terminal with a single command. Built on [compress-pd
 
 **Prerequisite:**
 
-- Node.js v22.18.0 or higher
+- Node.js v18+
 - [Ghostscript](https://www.ghostscript.com/releases/gxpsdnld.html) - Must be installed and added to system PATH
+
+**Install globally:**
+
+```shell
+    $ npm i -g squish
+```
+
+**For local development:**
 
 ```shell
     $ npm install
@@ -36,7 +44,7 @@ You can choose the compression level by using flags. The flags are as follows -
         --vl, --vlow   minimal compression, highest quality (300 dpi), best in professional settings, 'prepress' in compress-pdf
         --l, --low     low compression, high quality (300 dpi), best for everyday use, 'printer' in compress-pdf
         --h, --high    medium compression and quality (150 dpi), 'ebook' in compress-pdf
-        --vh, --vhigh  highest compression, lowest qulaity (72 dpi), 'screen' in compress-pdf
+        --vh, --vhigh  highest compression, lowest quality (72 dpi), 'screen' in compress-pdf
         -h, --help     display help for command
 ```
 
@@ -45,7 +53,3 @@ You can choose the compression level by using flags. The flags are as follows -
 ```shell
     $ squish --vh example.pdf
 ```
-
-## Plan
-
-Adding image compression feature...
