@@ -7,7 +7,7 @@ Compress your PDFs in your terminal with a single command. Built on [compress-pd
 **Prerequisite:**
 
 - Node.js v18+
-- [Ghostscript](https://www.ghostscript.com/releases/gxpsdnld.html) - Must be installed and added to system PATH
+- [Ghostscript](https://www.ghostscript.com/releases/gsdnld.html) - Must be installed and added to system PATH
 
 **Install globally:**
 
