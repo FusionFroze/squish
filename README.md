@@ -12,7 +12,7 @@ Compress your PDFs in your terminal with a single command. Built on [compress-pd
 **Install globally:**
 
 ```shell
-    $ npm i -g squish
+    $ npm i -g @fusionfroze/squish
 ```
 
 **For local development:**
