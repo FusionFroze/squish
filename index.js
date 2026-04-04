@@ -21,9 +21,14 @@ program
     "--vh, --vhigh",
     "highest compression, lowest qulaity (72 dpi), 'screen' in compress-pdf",
   )
+  .addHelpText(
+    "after",
+    `\nExample usage: 
+  squish --h example
+  squish --vlow example.pdf`,
+  )
   .action((fileName, options) => {
     execute(fileName, options);
-    // console.log(options);
   });
 
 program.parse();
