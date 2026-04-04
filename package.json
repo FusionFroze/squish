@@ -18,5 +18,12 @@
   },
   "bin": {
     "squish": "./index.js"
-  }
+  },
+  "keywords": [
+    "pdf",
+    "compress",
+    "compression",
+    "cli",
+    "terminal"
+  ]
 }
