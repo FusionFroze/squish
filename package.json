@@ -20,10 +20,19 @@
     "squish": "./index.js"
   },
   "keywords": [
+    "squish",
     "pdf",
     "compress",
     "compression",
     "cli",
     "terminal"
-  ]
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FusionFroze/squish"
+  },
+  "homepage": "https://github.com/FusionFroze/squish/#readme",
+  "bugs": {
+    "url": "https://github.com/FusionFroze/squish/issues"
+  }
 }
